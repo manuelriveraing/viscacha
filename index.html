@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vizcacha E-commerce | Tecnología y productos andinos</title>
+    <meta name="description" content="Tienda en línea boliviana de tecnología, textiles de alpaca y alimentos andinos con precios en bolivianos.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilos.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap barra">
+        <a class="logo" href="#inicio">
+          <img src="img/logo.jpg" alt="Logotipo de Vizcacha">
+          <span>Vizcacha</span>
+        </a>
+        <nav id="menu" aria-label="Menú principal">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li class="tiene-sub">
+              <a href="#productos" aria-haspopup="true">Productos ▾</a>
+              <ul class="sub">
+                <li><a href="#productos">Ver todo</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#textiles">Textiles</a></li>
+                <li><a href="#alimentos">Alimentos andinos</a></li>
+                <li><a href="#precios">Lista de precios</a></li>
+              </ul>
+            </li>
+            <li class="tiene-sub">
+              <a href="#nosotros" aria-haspopup="true">Nosotros ▾</a>
+              <ul class="sub">
+                <li><a href="#quienes">Quiénes somos</a></li>
+                <li><a href="#envios">Envíos en Bolivia</a></li>
+                <li><a href="#valores">Nuestros valores</a></li>
+              </ul>
+            </li>
+            <li class="tiene-sub">
+              <a href="#contacto" aria-haspopup="true">Contacto ▾</a>
+              <ul class="sub">
+                <li><a href="#formulario">Escríbenos</a></li>
+                <li><a href="#ubicacion">Dónde estamos</a></li>
+                <li><a href="#faq">Preguntas frecuentes</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <button class="btn-carrito" aria-label="Abrir carrito">
+          <img src="img/carrito.svg" alt="" class="ico">
+          <span id="cuenta">0</span>
+        </button>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="wrap">
+          <div class="reveal">
+            <h1>Tecnología y tradición andina, en tu puerta</h1>
+            <p>Audífonos, hubs, cables, textiles de alpaca y alimentos andinos con envío a todo el país. Precios en bolivianos.</p>
+            <a class="btn grande" href="#productos">Ver productos</a>
+            <a class="btn borde" href="#destacados">Ir a destacados</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="categorias">
+        <div class="wrap">
+          <h2>Compra por categoría</h2>
+          <div class="grid">
+            <a class="cat-link reveal" href="#tecnologia">
+              <img class="cat-ico" src="img/categorias/tecnologia.svg" alt="">
+              <h3>Tecnología</h3>
+              <p>Audífonos, hubs y cables desde Bs 35.</p>
+            </a>
+            <a class="cat-link reveal" href="#textiles">
+              <img class="cat-ico" src="img/categorias/textiles.svg" alt="">
+              <h3>Textiles</h3>
+              <p>Alpaca y aguayos desde Bs 90.</p>
+            </a>
+            <a class="cat-link reveal" href="#alimentos">
+              <img class="cat-ico" src="img/categorias/alimentos.svg" alt="">
+              <h3>Alimentos andinos</h3>
+              <p>Quinua, café y miel desde Bs 25.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="destacados" class="claro">
+        <div class="wrap">
+          <h2>Los más pedidos</h2>
+          <div class="grid" id="destacados-grid"></div>
+        </div>
+      </section>
+
+      <section id="historia">
+        <div class="wrap dos">
+          <div class="reveal">
+            <h2>La vizcacha nos guía</h2>
+            <p>Vizcacha nació en La Paz para que cualquier persona compre tecnología y productos andinos sin salir de casa. Importamos accesorios de calidad y trabajamos con productores de Bolivia a precios justos.</p>
+            <div class="stats">
+              <div><b data-count="14">0</b>productos</div>
+              <div><b data-count="9">0</b>departamentos con envío</div>
+              <div><b data-count="3">0</b>categorías</div>
+            </div>
+          </div>
+          <img class="reveal" data-zoom src="img/banner.jpg" alt="Vizcacha junto a un paquete en un paisaje de roca del altiplano" loading="lazy">
+        </div>
+      </section>
+
+      <div class="cabecera-pag" id="productos">
+        <div class="wrap">
+          <h1>Productos</h1>
+        </div>
+      </div>
+
+      <section id="buscador">
+        <div class="wrap">
+          <label for="buscar">Busca un producto</label>
+          <input id="buscar" class="buscador" type="search" placeholder="Ejemplo: audífonos, hub, cable">
+        </div>
+      </section>
+
+      <section id="tecnologia" class="claro">
+        <div class="wrap">
+          <h2>Tecnología</h2>
+          <div class="grid" data-cat="tecnologia"></div>
+        </div>
+      </section>
+
+      <section id="textiles">
+        <div class="wrap">
+          <h2>Textiles</h2>
+          <div class="grid" data-cat="textiles"></div>
+        </div>
+      </section>
+
+      <section id="alimentos" class="claro">
+        <div class="wrap">
+          <h2>Alimentos andinos</h2>
+          <div class="grid" data-cat="alimentos"></div>
+        </div>
+      </section>
+
+      <section id="precios">
+        <div class="wrap">
+          <h2>Lista de precios en bolivianos</h2>
+          <div class="tabla">
+            <table id="tabla-productos">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Categoría</th>
+                  <th class="num">Precio</th>
+                  <th>Compra</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div class="cabecera-pag" id="nosotros">
+        <div class="wrap">
+          <h1>Nosotros</h1>
+        </div>
+      </div>
+
+      <section id="quienes">
+        <div class="wrap dos">
+          <div class="reveal">
+            <h2>Quiénes somos</h2>
+            <p>Somos una tienda en línea boliviana. Elegimos accesorios de tecnología y productos andinos, los probamos, los empacamos con cuidado y los enviamos a tu ciudad.</p>
+            <p style="margin-top:1rem">Nuestra mascota es la vizcacha, un animal de las rocas del altiplano que siempre está atento a lo que pasa a su alrededor.</p>
+          </div>
+          <img class="reveal" data-zoom src="img/logo.jpg" alt="Logotipo de Vizcacha E-commerce con una vizcacha dibujada" loading="lazy">
+        </div>
+      </section>
+
+      <section id="envios" class="claro">
+        <div class="wrap">
+          <h2>Costos de envío en Bolivia</h2>
+          <div class="tabla">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ciudad</th>
+                  <th>Tiempo estimado</th>
+                  <th class="num">Costo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>La Paz y El Alto</td><td>1 día</td><td class="num">Bs 15,00</td></tr>
+                <tr><td>Cochabamba</td><td>2 días</td><td class="num">Bs 35,00</td></tr>
+                <tr><td>Sucre</td><td>2 a 3 días</td><td class="num">Bs 38,00</td></tr>
+                <tr><td>Santa Cruz</td><td>2 a 3 días</td><td class="num">Bs 40,00</td></tr>
+                <tr><td>Tarija</td><td>3 días</td><td class="num">Bs 45,00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:1rem">Envío gratis en compras desde Bs 500.</p>
+        </div>
+      </section>
+
+      <section id="valores">
+        <div class="wrap">
+          <h2>Nuestros valores</h2>
+          <div class="grid">
+            <article class="card reveal">
+              <div class="cuerpo">
+                <h3>🤝 Precio justo</h3>
+                <p>Precios claros en bolivianos y pago justo a los productores.</p>
+              </div>
+            </article>
+            <article class="card reveal">
+              <div class="cuerpo">
+                <h3>♻️ Empaque reciclable</h3>
+                <p>Cajas de cartón reciclado y sin plástico innecesario.</p>
+              </div>
+            </article>
+            <article class="card reveal">
+              <div class="cuerpo">
+                <h3>📦 Entrega segura</h3>
+                <p>Si tu pedido llega dañado o con falla, lo cambiamos.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="cabecera-pag" id="contacto">
+        <div class="wrap">
+          <h1>Contacto</h1>
+        </div>
+      </div>
+
+      <section id="formulario">
+        <div class="wrap">
+          <h2>Escríbenos</h2>
+          <form id="form-contacto" novalidate>
+            <label>Nombre completo
+              <input name="nombre" autocomplete="name">
+              <span class="error" id="e-nombre"></span>
+            </label>
+            <label>Correo electrónico
+              <input name="correo" type="email" autocomplete="email">
+              <span class="error" id="e-correo"></span>
+            </label>
+            <label>Tema
+              <select name="tema">
+                <option>Consulta sobre un producto</option>
+                <option>Estado de mi pedido</option>
+                <option>Venta al por mayor</option>
+              </select>
+            </label>
+            <label>Mensaje
+              <textarea name="mensaje" rows="4"></textarea>
+              <span class="error" id="e-mensaje"></span>
+            </label>
+            <button class="btn grande" type="submit">Enviar mensaje</button>
+            <p class="ok" id="ok-form" hidden>Mensaje enviado. Te responderemos hoy.</p>
+          </form>
+        </div>
+      </section>
+
+      <section id="ubicacion" class="claro">
+        <div class="wrap">
+          <h2>Dónde estamos</h2>
+          <p>
+            Atendemos de lunes a sábado, de 9:00 a 18:00.<br>
+            Zona Sopocachi, La Paz, Bolivia.<br>
+            WhatsApp: +591 700 00000<br>
+            Correo: hola@vizcacha.bo
+          </p>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="wrap">
+          <h2>Preguntas frecuentes</h2>
+          <details>
+            <summary>¿Cómo pago mi pedido?</summary>
+            <p>Con transferencia bancaria, QR o pago contra entrega en La Paz y El Alto.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar un producto?</summary>
+            <p>Sí, hasta 7 días después de recibirlo y en su empaque original.</p>
+          </details>
+          <details>
+            <summary>¿Hacen envíos fuera de Bolivia?</summary>
+            <p>Por ahora no. Solo enviamos dentro del país.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="pie">
+          <div>
+            <h3>Vizcacha E-commerce</h3>
+            <p>Tecnología y productos andinos, directo a tu casa.</p>
+          </div>
+          <div>
+            <h3>Secciones</h3>
+            <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#productos">Productos</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Contacto</h3>
+            <p>
+              La Paz, Bolivia<br>
+              hola@vizcacha.bo<br>
+              +591 700 00000
+            </p>
+          </div>
+        </div>
+        <p class="creditos">© 2026 Vizcacha E-commerce. Todos los derechos reservados. Proyecto académico desarrollado en el Instituto LIFE, La Paz, Bolivia. Autor: José Manuel Rivera Claure.</p>
+      </div>
+    </footer>
+    <script src="js/java.js"></script>
+  </body>
+</html>
